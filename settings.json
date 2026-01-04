@@ -1,0 +1,82 @@
+{
+  "exchange": {
+    "name": "okx",
+    "api_key": "a80f19f0-c8a0-4638-9770-727e4b0e2052",
+    "secret": "E039F0A9C2B83993D7C01FB1E63BCB43",
+    "password": "Quant@20250702!OKX",
+    "testnet": true,
+    "proxies": {
+      "http": "http://127.0.0.1:7890",
+      "https": "http://127.0.0.1:7890"
+    }
+  },
+  "trading": {
+    "symbols": [
+      "BTC/USDT",
+      "ETH/USDT"
+    ],
+    "initial_capital": 1000,
+    "risk_per_trade": 0.02,
+    "max_position": 0.3,
+    "take_profit": 0.02,
+    "stop_loss": 0.01
+  },
+  "strategy": {
+    "name": "MultiTimeframeMA",
+    "timeframes": [
+      "15m",
+      "1h",
+      "4h"
+    ],
+    "weights": {
+      "15m": 0.2,
+      "1h": 0.3,
+      "4h": 0.5
+    },
+    "fast_period": 10,
+    "slow_period": 30,
+    "rsi_period": 14,
+    "rsi_oversold": 30,
+    "rsi_overbought": 70
+  },
+  "monitoring": {
+    "log_level": "INFO",
+    "save_trades": true,
+    "save_candles": true
+  },
+"strategy": {
+  "name": "MultiTimeframeEnhanced",
+  "timeframes": ["15m", "1h", "4h"],
+  "weights": {
+    "15m": 0.2,
+    "1h": 0.3,
+    "4h": 0.5
+  },
+  "indicators": {
+    "ma": {
+      "fast_period": 10,
+      "slow_period": 30
+    },
+    "rsi": {
+      "period": 14,
+      "oversold": 30,
+      "overbought": 70
+    },
+    "macd": {
+      "fast": 12,
+      "slow": 26,
+      "signal": 9
+    },
+    "bollinger": {
+      "window": 20,
+      "num_std": 2
+    }
+  },
+  "signal_thresholds": {
+    "buy": 0.4,
+    "sell": 0.4,
+    "strong_buy": 0.7,
+    "strong_sell": 0.7
+  }
+}
+}

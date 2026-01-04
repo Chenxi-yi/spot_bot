@@ -1,0 +1,17 @@
+env: demo
+
+symbols:
+  - BTC-USDT
+  - ETH-USDT
+
+timeframes:
+  signal_tf: 1H
+  trend_tf: 4H
+
+okx:
+  public_base_url: "https://www.okx.com"
+  timeout_sec: 10
+
+okx_private:
+  mode: demo   # demo or live
+

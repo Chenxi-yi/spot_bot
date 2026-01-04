@@ -1,0 +1,34 @@
+# ---- secrets / env ----
+.env
+.env.*
+*.key
+*.pem
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+ENV/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- logs / runtime ----
+*.log
+logs/
+*.sqlite3
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
